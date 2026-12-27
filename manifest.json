@@ -1,0 +1,18 @@
+{
+  "name": "مصحف الدكتور أحمد رفعت",
+  "short_name": "د. أحمد رفعت",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./reciter.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
